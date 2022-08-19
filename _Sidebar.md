@@ -1,0 +1,1 @@
+![database schema](https://github.com/jrchew15/soundcloud-clone/blob/main/backend/assets/soundcloud_dbdiagram.png?raw=true)
