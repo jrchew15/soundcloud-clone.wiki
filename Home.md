@@ -5,16 +5,4 @@ Planned Features:
 3. Playlists CRUD
 
 Shape of state:
-state: {
-   user: {
-      userId
-      email
-      username
-   }
-   songQueue: [
-      {
-         songId
-         songImg
-         audioUrl
-      }
-   ]
+`state: {   user: {      userId,      email,      username   },   songQueue: [      {         songId,         songImg,         audioUrl      }   ]`
