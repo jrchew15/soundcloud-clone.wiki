@@ -1,4 +1,4 @@
-# SoundCloud Clone
+# NoiseFog API (SoundCloud Clone)
 
 ## Database Schema Design
 
